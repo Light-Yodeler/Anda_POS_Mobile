@@ -1,0 +1,27 @@
+[package]
+name = "anda-pos-core"
+version = "1.14.1"
+edition = "2021"
+description = "Offline POS core engine compatible with Anda POS (resto-pos-electron)"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+name = "anda_pos_core"
+
+[dependencies]
+rusqlite = { version = "0.32.1", features = ["bundled", "backup"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+hex = "0.4"
+chrono = { version = "0.4", features = ["serde"] }
+rust_xlsxwriter = "0.79"
+uniffi = "0.28"
+thiserror = "2.0"
+base64 = "0.22"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp"] }
+unicode-normalization = "0.1"
+
+[dev-dependencies]
+tempfile = "3.13"
+

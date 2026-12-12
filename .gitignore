@@ -1,0 +1,17 @@
+.DS_Store
+rust/target/
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.apk
+*.aab
+*.iml
+*.jks
+*.keystore
+*.p12
+.antislop-pixel/
+stitch_anda_pos_mobile_design.zip
+

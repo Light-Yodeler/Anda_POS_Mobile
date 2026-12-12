@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AndaPos" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#163F31</item>
+        <item name="android:navigationBarColor">#F3F1E8</item>
+        <item name="android:windowBackground">#F3F1E8</item>
+    </style>
+</resources>
+
